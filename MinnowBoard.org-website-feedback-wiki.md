@@ -1,4 +1,4 @@
-Welcome to the MinnowBoard.org website wiki!
+Welcome to the MinnowBoard.org website feedback wiki!
 
 The main web site is http://www.minnowbaord.org
 
