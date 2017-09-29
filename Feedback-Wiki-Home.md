@@ -2,7 +2,7 @@ Welcome to the MinnowBoard.org website feedback wiki!
 
 The main web site is http://www.minnowbaord.org
 
-That is where you will find all you need to know about the MinnowBoard organisation and the various MinnowBoards that spawned from our designs.
+[That](http://www.minnowbaord.org) is where you will find all you need to know about the MinnowBoard organisation and the various MinnowBoards that spawned from our designs.
 
 This wiki is a place where community members can leave feedback for sections on that web-site. While we strive to keep everything up-to-date and correct errors and omissions as soon as we become aware of them, there is only a limited bandwidth we have to devote to maintaining the web site.
 
