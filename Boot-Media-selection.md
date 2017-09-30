@@ -1,3 +1,3 @@
-Feedback Forum for [https://stg2.minnowboard.org/tutorials/best-practice-boot-media-selection/](https://stg2.minnowboard.org/tutorials/best-practice-boot-media-selection/)
+Feedback Forum for [https://www.minnowboard.org/tutorials/best-practice-boot-media-selection/](https://www.minnowboard.org/tutorials/best-practice-boot-media-selection/)
 
 Need to make abundantly clear this is concerned with the pre-installed UEFI firmware. That this is the default factory installed FW, but it can be both customized, and the menus altered or removed altogether, or replaced with another boot firmware. 
