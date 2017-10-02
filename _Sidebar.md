@@ -2,7 +2,7 @@
 * [[Getting Started with MinnowBoard Turbot]]  
 * [[Blinking an LED]]  
 * [[Setting up your Board]]  
-* [[Connecting a device or sensor to the LSE]]  
+* [[Connecting a sensor device]]  
 
 [[Best Practices Feedback and Forum]]
 * [[Contributions]]
