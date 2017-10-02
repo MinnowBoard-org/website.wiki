@@ -7,4 +7,4 @@
 [[Best Practices Feedback and Forum]]
 * [[Contributions]]
 * [[Boot Media selection]]
-* [[Serial-Connection]]
+* [[Serial connection]]
