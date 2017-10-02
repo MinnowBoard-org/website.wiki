@@ -9,3 +9,4 @@
 * [[Boot Media selection]]
 * [[Linux USB thumb drive initialization]]
 * [[Serial connection]]
+* [[Windows USB Thumb drive initialization]]
