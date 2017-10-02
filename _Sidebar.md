@@ -7,4 +7,5 @@
 [[Best Practices Feedback and Forum]]
 * [[Contributions]]
 * [[Boot Media selection]]
+* [[Linux USB thumb drive initialization]]
 * [[Serial connection]]
