@@ -1,1 +1,1 @@
-Feedback forum for https://www.minnowboard.org/setup/ - sign=in and click the (Edit) button to add your feedback.
+Feedback forum for https://www.minnowboard.org/setup/ - sign-in and click the (Edit) button to add your feedback.
