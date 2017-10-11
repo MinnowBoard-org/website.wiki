@@ -6,7 +6,7 @@
 
 [[Best Practices Feedback and Forum]]
 * [[Contributions]]
-* [[Boot Media selection]]
+* [[Boot Media Selection]]
 * [[Linux USB Flash Drive Initialization]]
 * [[Serial Connection]]
 * [[Windows USB Flash Drive Initialization]]
