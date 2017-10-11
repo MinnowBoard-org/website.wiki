@@ -1,4 +1,6 @@
-Feedback forum for <https://www.minnowboard.org/tutorials/blinking-the-d2-led/> - Sign-in and click the [Edit] button to add your feedback.
+Feedback forum for <https://www.minnowboard.org/tutorials/blinking-the-d2-led/> 
+
+Sign in and click the **Edit** button to add your feedback.
 
 Step 4 is missing.
 
