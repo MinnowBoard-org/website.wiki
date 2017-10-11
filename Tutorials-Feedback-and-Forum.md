@@ -4,5 +4,5 @@ These pages reference the main tutorials, but here in the wiki they are also int
 
 [[Getting Started with MinnowBoard Turbot]]  
 [[Blinking an LED]]  
-[[Setting up your Board]]  
-[[Connecting a device or sensor to the LSE]]  
+[[Setting up Your Board]]  
+[[Connecting a Device or Sensor to the LSE]]  
