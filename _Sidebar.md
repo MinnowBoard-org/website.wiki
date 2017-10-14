@@ -2,7 +2,8 @@
 * [[Getting Started with MinnowBoard Turbot]]  
 * [[Blinking an LED]]  
 * [[Setting Up Your Board]]  
-* [[Connecting a Device or Sensor to the LSE]]  
+* [[Connecting a Device or Sensor to the LSE]]
+* [[Installing Ubuntu]] 
 
 [[Best Practices Feedback and Forum]]
 * [[Contributions]]
