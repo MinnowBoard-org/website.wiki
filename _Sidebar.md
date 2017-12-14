@@ -13,4 +13,4 @@
 * [[Serial Connection]]
 * [[Windows USB Flash Drive Initialization]]
 
-[[ Troubleshooting | Getting Started Troubleshooting ]]
+[[ Troubleshooting | Troubleshooting ]]
