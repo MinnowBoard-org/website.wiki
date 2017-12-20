@@ -14,3 +14,5 @@
 * [[Windows USB Flash Drive Initialization]]
 
 [[ Troubleshooting | Troubleshooting ]]
+
+[[ Lab Notes | LabNotes ]]
