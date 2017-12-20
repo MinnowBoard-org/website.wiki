@@ -15,4 +15,4 @@
 
 [[ Troubleshooting | Troubleshooting ]]
 
-[[ Lab Notes | LabNotes ]]
+[[ Lab Notes | Lab Notes ]]
