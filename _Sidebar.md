@@ -4,6 +4,7 @@
 * [[Setting Up Your Board]]  
 * [[Connecting a Device or Sensor to the LSE]]
 * [[Installing Ubuntu]]
+* [[Installing yocto]]
 * [[SPI Flash Programmer]] 
 
 [[Best Practices Feedback and Forum]]
