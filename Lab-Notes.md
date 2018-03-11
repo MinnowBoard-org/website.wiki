@@ -11,4 +11,4 @@ USB BOOT Media structures and partitions
 
 [Ubuntu Install hack to overcome disk size limit.](https://askubuntu.com/questions/395932/can-i-install-ubuntu-in-a-3-5-gb-mini-pc)
 
-[Node-Red notes]
+[[Node-Red notes]]
