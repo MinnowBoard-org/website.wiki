@@ -4,3 +4,6 @@ These pages reference the best practices, but here in the wiki they are also int
 
 * [[Contributions]]
 * [[Boot Media Selection]]
+* [[Linux USB Flash Drive Initialization]]
+* [[Serial Connection]]
+* [[Windows USB Flash Drive Initialization]]
