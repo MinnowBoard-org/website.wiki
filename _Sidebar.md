@@ -3,6 +3,7 @@
 * [[Blinking an LED]]  
 * [[Setting Up Your Board]]  
 * [[Connecting a Device or Sensor to the LSE]]
+* [[MinnowBoard Servo Control]]  
 * [[Installing Ubuntu]]
 * [[Installing yocto]]
 * [[SPI Flash Programmer]] 
