@@ -6,6 +6,7 @@ These pages reference the main tutorials, but here in the wiki they are also int
 [[Blinking an LED]]  
 [[Setting up Your Board]]  
 [[Connecting a Device or Sensor to the LSE]]  
+[[MinnowBoard Servo Control]]
 [[Installing Ubuntu]]   
 [[Installing yocto]]   
 [[SPI Flash Programmer]]   
